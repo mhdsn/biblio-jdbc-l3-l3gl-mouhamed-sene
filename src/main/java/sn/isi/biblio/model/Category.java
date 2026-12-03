@@ -1,0 +1,20 @@
+package sn.isi.biblio.model;
+
+public class Category {
+    private int id;
+    private String label;
+    public Category(){}
+    public Category(int id, String label){
+        this.id = id;
+        this.label = label;
+    }
+    public int getId() {return id;}
+    public String getLabel() {return label;}
+    public void setId(int id){this.id = id;}
+    public void setLabel(String label){ this.label = label;}
+
+    @Override
+    public String toString() {
+        return "ID de la categorie : " + id + " Label de la categorie : " + label;
+    }
+}
